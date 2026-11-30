@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.1",
     "description": "Free, open-source, privacy-first speech-to-text that transcribes locally on your machine",
     "homepage": "https://echophrase.com",
     "license": {
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/imperium42/echophrase-releases/releases/download/v1.1.0/Echophrase_1.1.0_x64-setup.exe#/setup.exe",
-            "hash": "3a62f7951d43b9346f658ad91751943745a746ac3d5b0f2fa51d62f95d154916"
+            "url": "https://github.com/imperium42/echophrase-releases/releases/download/v1.2.1/Echophrase_1.2.1_x64-setup.exe#/setup.exe",
+            "hash": "590a010a39ebc4c5ee47ed667ea867942602187dde02e6487d24600b280dd5f4"
         }
     },
     "pre_install": "if ($dir -match ' ') { error 'The installation directory cannot include a space'; break }",
